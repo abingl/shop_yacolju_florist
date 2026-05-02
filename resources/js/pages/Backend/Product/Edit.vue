@@ -54,7 +54,7 @@
 
                 <div class="pt-4">
                     <button type="submit" :disabled="form.processing"
-                        class="w-full rounded-xl bg-gray-900 py-4 font-bold text-white shadow-lg hover:bg-cyan-600 transition">
+                        class="w-full rounded-xl bg-pink-300  py-4 font-bold text-white shadow-lg hover:bg-pink-500 transition">
                         {{ form.processing ? 'Memproses...' : 'Update Product' }}
                     </button>
                     <a href="/product" class="mt-4 block text-center text-sm text-gray-400">Batal</a>

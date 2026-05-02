@@ -46,7 +46,7 @@
                     </p>
                 </div>
 
-                <div class="group"> 
+                <div class="group">
                     <label class="mb-2 block text-sm font-semibold text-gray-700">Stock</label>
                     <input type="number" v-model="form.stock" placeholder="Contoh: 10"
                         class="block w-full rounded-xl border-gray-200 bg-gray-50 px-4 py-3 transition-all outline-none focus:border-transparent focus:bg-white focus:ring-2 focus:ring-cyan-500" />
@@ -64,7 +64,7 @@
 
                 <div class="pt-4">
                     <button type="submit" :disabled="form.processing"
-                        class="w-full rounded-xl bg-gray-900 py-4 font-bold text-white shadow-lg shadow-gray-200 transition-colors hover:bg-cyan-600 active:scale-[0.98]">
+                        class="w-full rounded-xl bg-pink-300  py-4 font-bold text-white shadow-lg shadow-gray-200 transition-colors hover:bg-pink-500 active:scale-[0.98]">
                         {{ form.processing ? 'Memproses...' : 'Simpan Product' }}
                     </button>
 

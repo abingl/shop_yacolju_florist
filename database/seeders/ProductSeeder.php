@@ -13,6 +13,7 @@ class ProductSeeder extends Seeder
         // Ambil ID category yang sudah ada
         $papan = Category::where('name', 'Bunga Papan Ucapan')->first()?->id;
         $bouquet = Category::where('name', 'Hand Bouquet')->first()?->id;
+        $valentine = Category::where('name', 'Valentine')->first()?->id;
 
         $products = [
             [
@@ -36,11 +37,11 @@ class ProductSeeder extends Seeder
                 'name' => 'Rose Bouquet Classic',
                 'price' => 300000,
                 'description' => 'Buket mawar merah segar isi 10 tangkai.',
-                'image' => 'products/bunga3.jpg', // SESUAIKAN NAMA FILE
+                'image' => 'products/wisuda1.jpg', // SESUAIKAN NAMA FILE
                 'stock' => 5,
             ],
             [
-                'category_id' => $bouquet,
+                'category_id' => $valentine,
                 'name' => 'Valentine Bouquet',
                 'price' => 250000,
                 'description' => 'Buket bunga matahari untuk hadiah wisuda.',

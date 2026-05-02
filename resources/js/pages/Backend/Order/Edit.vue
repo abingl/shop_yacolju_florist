@@ -1,7 +1,7 @@
 <template>
     <MainLayout>
         <div class="mx-auto max-w-4xl px-4 py-10">
-            <Link href="/order" class="text-sm text-cyan-600 hover:underline flex items-center gap-1 mb-4">
+            <Link href="/order" class="text-sm text-gray-600 hover:underline flex items-center gap-1 mb-4">
                 ← Kembali ke Daftar Order
             </Link>
 
@@ -29,7 +29,7 @@
                             </div>
 
                             <button type="submit" :disabled="form.processing"
-                                class="w-full inline-flex justify-center items-center rounded-md border border-transparent bg-cyan-600 py-2 px-4 text-sm font-medium text-white shadow-sm hover:bg-cyan-700 focus:outline-none disabled:opacity-50 transition">
+                                class="w-full inline-flex justify-center items-center rounded-md border border-transparent bg-pink-300 py-2 px-4 text-sm font-medium text-white shadow-sm hover:bg-pink-500 focus:outline-none disabled:opacity-50 transition">
                                 {{ form.processing ? 'Menyimpan...' : 'Simpan Perubahan' }}
                             </button>
                         </form>
@@ -51,7 +51,7 @@
                                 </div>
                                 <div>
                                     <p class="text-xs text-gray-400 uppercase font-bold">Total Pembayaran</p>
-                                    <p class="text-sm font-bold text-cyan-600">Rp {{
+                                    <p class="text-sm font-bold text-pink-600">Rp {{
                                         order.total_price.toLocaleString('id-ID') }}</p>
                                 </div>
                             </div>

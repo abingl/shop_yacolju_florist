@@ -2,13 +2,13 @@
     <!-- utk heading -->
     <MainLayout>
         <h1 class="text-gray-8 00 my-10 text-3xl font-bold">Category</h1>
-        <a href="/category/create" class="mb-4 inline-block rounded bg-cyan-600 px-4 py-2 text-white">
+        <a href="/category/create" class="mb-4 inline-block rounded bg-pink-300 px-4 py-2 text-white hover:bg-pink-500">
             Tambah Category</a>
         <!-- utk body/content -->
         <div class="mx-20">
             <table class="w-full border-collapse border">
                 <thead>
-                    <tr class="bg-gray-100">
+                    <tr class="bg-pink-100">
                         <th class="border p-2">Nama Kategori Bunga</th>
                         <th class="border p-2">Aksi</th>
                     </tr>
@@ -94,7 +94,7 @@ const hapus = (id: string) => {
         text: "Data produk akan hilang permanen!",
         icon: 'warning',
         showCancelButton: true,
-        confirmButtonColor: '#0891b2',
+        confirmButtonColor: '#ff85c2',
         cancelButtonColor: '#ef4444',
         confirmButtonText: 'Ya, Hapus!',
         cancelButtonText: 'Batal'

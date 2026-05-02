@@ -5,7 +5,7 @@ import { Link } from '@inertiajs/vue3';
 const isOpen = ref(false);
 </script>
 
-<template>
+<template class="bg-pink-300">
     <div class="sidebar" :class="{ open: isOpen }" @mouseenter="isOpen = true" @mouseleave="isOpen = false">
         <h3 v-if="isOpen">Menu</h3>
 
@@ -42,7 +42,7 @@ const isOpen = ref(false);
 .sidebar {
     width: 60px;
     height: 100vh;
-    background: #2c3e50;
+    background-color: #ff85c2;
     color: white;
     transition: 0.3s;
     padding: 10px;

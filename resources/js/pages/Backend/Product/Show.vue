@@ -29,10 +29,10 @@
                     <div class="md:col-span-2 space-y-6">
                         <div>
                             <span
-                                class="inline-block rounded-full bg-cyan-50 px-4 py-1 text-xs font-bold uppercase tracking-widest text-cyan-700">
+                                class="inline-block rounded-full bg-pink-50 px-4 py-1 text-xs font-bold uppercase tracking-widest text-pink-500">
                                 {{ productbyid.category?.name || 'Tanpa Kategori' }}
                             </span>
-                            <h1 class="mt-3 text-4xl font-extrabold text-gray-900 leading-tight">
+                            <h1 class="mt-3 text-4xl font-extrabold text-pink-600 leading-tight">
                                 {{ productbyid.name }}
                             </h1>
                         </div>
@@ -50,14 +50,14 @@
                     <div class="rounded-2xl bg-gray-50 p-6 h-fit border border-gray-100">
                         <div class="mb-6">
                             <span class="text-xs font-medium uppercase text-gray-400">Harga Terbaik</span>
-                            <p class="text-3xl font-black text-cyan-700 mt-1">
+                            <p class="text-3xl font-black text-pink-600 mt-1">
                                 Rp {{ productbyid.price.toLocaleString('id-ID') }}
                             </p>
                         </div>
 
                         <div class="space-y-3">
                             <a :href="`/product/${productbyid.id}/edit`"
-                                class="flex w-full items-center justify-center rounded-xl bg-gray-900 py-4 font-bold text-white transition hover:bg-cyan-600 shadow-lg shadow-gray-200">
+                                class="flex w-full items-center justify-center rounded-xl bg-pink-300 py-4 font-bold text-white transition hover:bg-pink-500 shadow-lg shadow-gray-200">
                                 Edit Detail Produk
                             </a>
                             <p class="text-center text-[10px] text-gray-400 uppercase tracking-widest">

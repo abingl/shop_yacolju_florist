@@ -1,10 +1,10 @@
 <template>
     <div class="flex min-h-screen">
-        <div class="flex-shrink-0 bg-slate-800">
+        <div class="flex-shrink-0 bg-pink-50">
             <Sidebar class="sticky top-0 h-screen" />
         </div>
 
-        <div class="flex flex-1 flex-col bg-gray-50 overflow-hidden">
+        <div class="flex flex-1 flex-col bg-pink-50 overflow-hidden">
             <Navbar />
 
             <main class="flex-1 p-6">

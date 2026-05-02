@@ -50,7 +50,7 @@ const submit = () => {
                 </div>
 
                 <div v-else class="bg-white p-12 rounded-[3rem] text-center border-2 border-dashed border-pink-100">
-                    <p class="text-gray-400 italic">Keranjangmu masih kosong nih, Bro. 🌸</p>
+                    <p class="text-gray-400 italic">Keranjangmu masih kosong nih...</p>
                     <Link href="/" class="text-pink-600 font-bold mt-4 inline-block">Cari Bunga Sekarang</Link>
                 </div>
             </div>
@@ -74,6 +74,14 @@ const submit = () => {
                     <div class="space-y-2">
                         <label class="text-xs font-bold text-pink-400 uppercase ml-2">Alamat Pengiriman</label>
                         <textarea v-model="form.address" placeholder="Alamat lengkap tujuan"
+                            class="w-full border-pink-100 rounded-2xl p-4 focus:ring-pink-500 shadow-sm" rows="3"
+                            required></textarea>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-pink-400 uppercase ml-2">Kalimat Ucapan</label>
+                        <textarea v-model="form.greeting_card"
+                            placeholder="Kalimat ucapan untuk buket bunga, contoh : Selamat wisuda! Teruslah mekar seperti bunga yang indah."
                             class="w-full border-pink-100 rounded-2xl p-4 focus:ring-pink-500 shadow-sm" rows="3"
                             required></textarea>
                     </div>

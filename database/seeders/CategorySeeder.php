@@ -36,7 +36,7 @@ class CategorySeeder extends Seeder
             ],
             [
                 'id' => Str::uuid(),
-                'name' => 'Buket Bunga Valentine',
+                'name' => 'Valentine',
                 'created_at' => now(),
                 'updated_at' => now(),
             ],

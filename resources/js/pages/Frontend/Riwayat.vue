@@ -11,7 +11,6 @@ defineProps({
 
     <Head title="Riwayat Pesanan - Yacolju Florist" />
     <Navbar />
-
     <main class="pt-32 pb-20 bg-[#FFF9FA] min-h-screen px-6">
         <div class="max-w-6xl mx-auto">
             <div class="mb-10">
@@ -60,13 +59,13 @@ defineProps({
                             <p class="text-sm text-pink-900/70"><span class="font-bold">Penerima:</span> {{
                                 order.recipient_name }} ({{ order.recipient_phone }})</p>
                             <p class="text-sm text-pink-900/70"><span class="font-bold">Alamat:</span> {{ order.address
-                            }}</p>
+                                }}</p>
                             <p class="text-sm text-pink-900/70 italic"><span
-                                    class="font-bold font-normal">Ucapan:</span> "{{ order.greeting_card || '-' }}"</p>
+                                    class="font-bold font-normal">Ucapan:</span> "{{ order.greeting_card }}"</p>
                             <div class="pt-4 border-t border-pink-100 mt-4 flex justify-between items-center">
                                 <span class="font-bold text-pink-950">Total Bayar</span>
                                 <span class="text-2xl font-bold text-pink-600">Rp {{ order.total_price.toLocaleString()
-                                }}</span>
+                                    }}</span>
                             </div>
                         </div>
                     </div>

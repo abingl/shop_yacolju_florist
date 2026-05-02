@@ -3,7 +3,7 @@
         <div class="mx-auto max-w-5xl px-4 py-10">
             <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
                 <div>
-                    <Link href="/order" class="text-sm text-cyan-600 hover:underline flex items-center gap-1 mb-2">
+                    <Link href="/order" class="text-sm text-gray-600 hover:underline flex items-center gap-1 mb-2">
                         ← Kembali ke Daftar
                     </Link>
                     <h1 class="text-3xl font-bold text-gray-800">Detail Pesanan</h1>
@@ -12,7 +12,7 @@
 
                 <div class="flex gap-2">
                     <Link :href="`/order/${order.id}/edit`"
-                        class="bg-amber-500 text-white px-5 py-2 rounded-lg font-medium hover:bg-amber-600 transition">
+                        class="bg-pink-300 text-white px-5 py-2 rounded-lg font-medium hover:bg-pink-500 transition">
                         Edit Status
                     </Link>
                     <button @click="window.print()"
@@ -59,7 +59,7 @@
                                     <td colspan="3"
                                         class="px-6 py-4 text-right font-bold text-gray-900 text-lg uppercase">Total
                                         Bayar</td>
-                                    <td class="px-6 py-4 text-right font-extrabold text-2xl text-cyan-600">
+                                    <td class="px-6 py-4 text-right font-extrabold text-2xl text-pink-600">
                                         Rp {{ order.total_price.toLocaleString('id-ID') }}
                                     </td>
                                 </tr>

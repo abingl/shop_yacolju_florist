@@ -7,7 +7,7 @@
         <div class="mx-20">
             <table class="w-full border-collapse border">
                 <thead>
-                    <tr class="bg-gray-100">
+                    <tr class="bg-pink-100">
                         <th class="border p-2">Customer</th>
                         <th class="border p-2">Total Price</th>
                         <th class="border p-2">Status</th>

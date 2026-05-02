@@ -16,7 +16,7 @@ const buyNow = (productId) => {
         preserveScroll: true,
         onSuccess: () => {
             // Notifikasi sukses
-            alert('Bunga pilihanmu sudah masuk keranjang! 🌸');
+            alert('Bunga pilihanmu sudah masuk keranjang!');
         }
     });
 };
@@ -32,10 +32,13 @@ const buyNow = (productId) => {
             <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
                 <div class="flex-1 space-y-8">
                     <span
-                        class="inline-block px-4 py-1.5 bg-pink-100 text-pink-600 rounded-full text-xs font-bold tracking-widest uppercase">Florist
+                        class="inline-block px-4 py-1.5 bg-pink-100 text-pink-600 rounded-full text-xs font-bold tracking-widest uppercase">
                         Jl. Raya Nanggalo No.20, Kp. Olo, Kec. Nanggalo, Kota Padang, Sumatera Barat 25143</span>
                     <h1 class="text-5xl md:text-7xl font-serif text-pink-950 leading-[1.1]">
-                        Katakan dengan <br> <span class="italic text-pink-500">Keindahan Bunga</span>
+                        Buket Bunga Indah <br>
+                        <span class="italic text-pink-500 text-3xl md:text-5xl block mt-2">
+                            untuk Setiap Momen Spesial
+                        </span>
                     </h1>
                     <div class="flex gap-4">
                         <a href="#koleksi"
@@ -119,22 +122,22 @@ const buyNow = (productId) => {
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                     <div class="space-y-6">
                         <div class="flex items-start space-x-4">
-                            <span class="text-pink-600 text-xl font-bold">📍</span>
+                            <span class="text-pink-600 text-xl font-bold"></span>
                             <p class="text-gray-700">Jl. Raya Nanggalo No.20, Kp. Olo, Kec. Nanggalo, Kota Padang,
                                 Sumatera Barat 25173</p>
                         </div>
                         <div class="flex items-center space-x-4">
-                            <span class="text-pink-600 text-xl font-bold">📸</span>
+                            <span class="text-pink-600 text-xl font-bold"></span>
                             <p class="text-gray-700">@yacolju_florist</p>
                         </div>
                         <div class="flex items-center space-x-4">
-                            <span class="text-pink-600 text-xl font-bold">📞</span>
+                            <span class="text-pink-600 text-xl font-bold"></span>
                             <p class="text-gray-700">+62 812-7089-6678</p>
                         </div>
 
                         <div class="w-full h-64 rounded-2xl overflow-hidden shadow-md mt-4 border-2 border-white">
                             <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3134!2d100.36!3d-0.9!"
+                                src="https://www.google.com/maps/embed?pb=!3m2!1sid!2sid!4v1739177338128!5m2!1sid!2sid!6m8!1m7!1sOSXJsgei1br7kxVu0yG_MA!2m2!1d-0.8973458710332417!2d100.3636036333624!3f149.95522!4f0!5f0.7820865974627469"
                                 width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
                             </iframe>
                         </div>
